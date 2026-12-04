@@ -118,3 +118,13 @@ Podgląd lokalny: `python -m http.server 8765 --directory landing-lead-magnet` �
 - [ ] Telefon (iOS Safari, Android Chrome): przycisk widoczny bez przewijania, klawiatura e-mail, brak przewijania w bok.
 - [ ] PageSpeed Insights mobile ≥ 90; podgląd linku w Messengerze/WhatsAppie pokazuje obraz OG.
 - [ ] Brak żółtych zaślepek `[...]` na stronach i w PDF.
+
+## Kierunek wizualny
+
+„Spokojny notariusz”: rzeczowy, ciepły, pewny. Wszystkie wartości są w zmiennych na górze `styles.css`.
+
+- **Paleta:** ciepłe, papierowe tło (`--cream`, `--sand`), granat zaufania (`--harbor`), **jeden akcent** `--ember` tylko dla CTA i liczby w nagłówku. Stonowane `--brick` (strata) i `--sage` (rozwiązanie) występują wyłącznie w sekcji „koszt błędu” i w walidacji.
+- **Typografia:** szeryf w nagłówkach (Iowan / Palatino / Georgia, czcionki systemowe, bez Google Fonts, więc bez transferu IP do Google), systemowy sans w treści, interlinia 1,65, szerokość tekstu do ~60 znaków.
+- **Rytm 8 px** (`--s1`…`--s7`), sekcje po 96 px na desktopie.
+- **Asymetria:** hero 7/5, schodkowe karty kosztów, lepka kolumna przy liście 12 kroków, jedna duża opinia plus dwie mniejsze, ciemne dolne CTA na pełną szerokość.
+- **Ruch:** łagodne pojawianie się sekcji (IntersectionObserver), hover tylko na urządzeniach z kursorem, wszystko wyłączone przy `prefers-reduced-motion`. Formularz w hero nie jest animowany, żeby CTA było widoczne od pierwszej klatki.

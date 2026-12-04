@@ -73,7 +73,7 @@
         </div>
       </div>
 
-      <div class="hero-side">
+      <div class="hero-side hero-in d2">
         <div class="mockup">
           <img src="assets/okladka.svg" alt="Okładka checklisty: 12 kroków przed wystawieniem mieszkania" width="420" height="470" fetchpriority="high">
         </div>
@@ -89,11 +89,11 @@
   </section>
 
   <!-- ===== KOSZT BŁĘDU (awersja do straty, liczby = proste przykłady rachunkowe) ===== -->
-  <section class="block">
+  <section data-reveal class="block">
     <div class="wrap">
       <h2>Ile może kosztować jeden błąd przy sprzedaży</h2>
       <p class="lead">Trzy proste przykłady. Kwoty są poglądowe, ale mechanizm jest ten sam przy każdym mieszkaniu.</p>
-      <div class="grid-3">
+      <div class="costs">
         <div class="cost">
           <h3>Cena „na próbę” za wysoko</h3>
           <p>Ogłoszenie z zawyżoną ceną szybko traci świeżość i często kończy się obniżką. Przy mieszkaniu za 600 000 zł każde 5% obniżki to:</p>
@@ -117,10 +117,13 @@
   </section>
 
   <!-- ===== CO JEST W ŚRODKU ===== -->
-  <section class="block alt">
-    <div class="wrap">
-      <h2>Co znajdziesz w checkliście</h2>
-      <p class="lead">12 kroków w kolejności, w jakiej warto je zrobić, każdy z kratkami do odhaczenia. Zrób kroki 1–4, zanim ktokolwiek obejrzy mieszkanie.</p>
+  <section data-reveal class="block alt">
+    <div class="wrap split">
+      <div class="split-intro">
+        <h2>Co znajdziesz w checkliście</h2>
+        <p class="lead">12 kroków w kolejności, w jakiej warto je zrobić, każdy z kratkami do odhaczenia. Zrób kroki 1–4, zanim ktokolwiek obejrzy mieszkanie.</p>
+        <a class="link-arrow" href="#pobierz">Pobierz całą listę</a>
+      </div>
       <ol class="steps">
         <li>Stan prawny mieszkania<small>Księga wieczysta: na co patrzeć w działach II–IV</small></li>
         <li>Dokumenty do umowy<small>Zaświadczenia, świadectwo energetyczne, hipoteka</small></li>
@@ -139,12 +142,12 @@
   </section>
 
   <!-- ===== DOWÓD SPOŁECZNY ===== -->
-  <section class="block">
+  <section data-reveal class="block">
     <div class="wrap">
       <h2>Sprzedawali w podobnej sytuacji jak Ty</h2>
       <p class="lead">Zamiana na większe, mieszkanie po rodzicach, przeprowadzka do innego miasta. Opinie z naszego profilu w Google. <span class="ph">[Wstaw tylko prawdziwe opinie, za zgodą autora; podaj, jak je weryfikujesz: link do profilu Google]</span></p>
-      <div class="grid-3">
-        <figure class="quote"><p class="ph">[Prawdziwa opinia klienta nr 1, np. o sprzedaży przy zamianie]</p><figcaption class="who">— <span class="ph">[Imię, miasto]</span>, opinia w Google</figcaption></figure>
+      <div class="quotes">
+        <figure class="quote quote--feature"><p class="ph">[Prawdziwa opinia klienta nr 1, np. o sprzedaży przy zamianie]</p><figcaption class="who">— <span class="ph">[Imię, miasto]</span>, opinia w Google</figcaption></figure>
         <figure class="quote"><p class="ph">[Prawdziwa opinia klienta nr 2, np. o sprzedaży po spadku]</p><figcaption class="who">— <span class="ph">[Imię, miasto]</span>, opinia w Google</figcaption></figure>
         <figure class="quote"><p class="ph">[Prawdziwa opinia klienta nr 3, np. o sprzedaży przy przeprowadzce]</p><figcaption class="who">— <span class="ph">[Imię, miasto]</span>, opinia w Google</figcaption></figure>
       </div>
@@ -152,7 +155,7 @@
   </section>
 
   <!-- ===== AUTOR ===== -->
-  <section class="block alt">
+  <section data-reveal class="block alt">
     <div class="wrap author">
       <div class="avatar"><span class="ph">[Prawdziwe zdjęcie agenta 320×320]</span></div>
       <div>
@@ -170,7 +173,7 @@
   </section>
 
   <!-- ===== POWTÓRZONE CTA ===== -->
-  <section class="block final" id="pobierz">
+  <section data-reveal class="block final" id="pobierz">
     <div class="wrap final-grid">
       <div>
         <h2>Zanim wystawisz ogłoszenie, poświęć 10 minut</h2>

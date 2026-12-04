@@ -242,3 +242,17 @@ initPopup();
     el.focus({ preventScroll: true });
   }
 })();
+
+// Spokojne pojawianie się sekcji poniżej hero (pomijane przy prefers-reduced-motion)
+(function () {
+  var items = document.querySelectorAll('[data-reveal]');
+  if (!items.length || !('IntersectionObserver' in window) ||
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('js');
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px -10% 0px', threshold: 0.08 });
+  items.forEach(function (el) { io.observe(el); });
+})();
