@@ -121,10 +121,12 @@ Podgląd lokalny: `python -m http.server 8765 --directory landing-lead-magnet` �
 
 ## Kierunek wizualny
 
-„Spokojny notariusz”: rzeczowy, ciepły, pewny. Wszystkie wartości są w zmiennych na górze `styles.css`.
+System **VoiceBox** (editorial, czerń/biel + jeden czerwony akcent). Pewność niesie typografia i kontrast, tekst zostaje spokojny. Wszystkie wartości są w zmiennych na górze `styles.css`.
 
-- **Paleta:** ciepłe, papierowe tło (`--cream`, `--sand`), granat zaufania (`--harbor`), **jeden akcent** `--ember` tylko dla CTA i liczby w nagłówku. Stonowane `--brick` (strata) i `--sage` (rozwiązanie) występują wyłącznie w sekcji „koszt błędu” i w walidacji.
-- **Typografia:** szeryf w nagłówkach (Iowan / Palatino / Georgia, czcionki systemowe, bez Google Fonts, więc bez transferu IP do Google), systemowy sans w treści, interlinia 1,65, szerokość tekstu do ~60 znaków.
-- **Rytm 8 px** (`--s1`…`--s7`), sekcje po 96 px na desktopie.
-- **Asymetria:** hero 7/5, schodkowe karty kosztów, lepka kolumna przy liście 12 kroków, jedna duża opinia plus dwie mniejsze, ciemne dolne CTA na pełną szerokość.
-- **Ruch:** łagodne pojawianie się sekcji (IntersectionObserver), hover tylko na urządzeniach z kursorem, wszystko wyłączone przy `prefers-reduced-motion`. Formularz w hero nie jest animowany, żeby CTA było widoczne od pierwszej klatki.
+- **Paleta:** tło `#FAFAFA`, tekst i przyciski `#0A0A0A`, tekst pomocniczy `#525252`. Czerwień `#EF4444` jest skalpelem, nie pędzlem: liczba „12” w nagłówku, podkreślenie 3 px pod „jeden błąd”, lewa ramka dużej opinii, górna krawędź popupu, hover CTA. Zielony `#16A34A` tylko dla „jak tego uniknąć” i walidacji.
+- **Typografia:** nagłówki Archivo Black → Arial Black (systemowy fallback, bez Google Fonts, więc bez transferu IP do Google), treść Work Sans → Segoe UI / systemowy sans. Skala: 56 / 38 / 24 / 20 / 16 / 12 / 11 px. Etykiety sekcji (overline) wersalikami z kreską 2 px.
+- **Kształt:** promień 0 wszędzie (poza awatarem), zero cieni i gradientów, struktura z ramek 2 px. Focus: `0 0 0 2px #FAFAFA, 0 0 0 4px #0A0A0A`.
+- **Świadome odstępstwa od VoiceBox:** CTA ma 56 px wysokości i 16 px tekstu (spec: 14 px), pole e-mail 52 px (spec: 44 px). Kwoty strat są czarne, nie czerwone, żeby na ekranie była jedna czerwień.
+- **Linia załamania (zmierzona):** H1 56 px mieści się w 2 liniach dopiero na pełnej szerokości (~1110 px), stąd nagłówek nad siatką formularz | okładka. CTA kończy się na 674 px przy 1366×768 i 670 px przy 375×812 (H1 26 px, 3 linie).
+- **Ruch:** krótkie pojawianie się sekcji, hover tylko z kursorem, wszystko wyłączone przy `prefers-reduced-motion`.
+- **Jeśli kupisz/pobierzesz fonty:** wrzuć Archivo Black i Work Sans jako self-hosted `woff2` z `@font-face`. Arial Black jest szerszy, więc po zmianie sprawdź łamanie H1.

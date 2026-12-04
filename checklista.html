@@ -5,34 +5,36 @@
 <title>Checklista sprzedającego: 12 kroków przed wystawieniem mieszkania</title>
 <meta name="robots" content="noindex">
 <style>
+  /* VoiceBox: czerń/biel, czerwień tylko na "12", ostre krawędzie, ramki zamiast cieni */
   @page { size: A4; margin: 16mm 15mm 16mm 15mm; }
-  :root { --navy:#183A52; --accent:#B4441C; --soft:#F5F0E8; --line:#E0D7CA; --ink:#1F2B34; }
+  :root { --black:#0A0A0A; --red:#EF4444; --surface:#F5F5F5; --line:#E5E5E5; --mid:#D4D4D4; --text2:#525252; }
   * { box-sizing: border-box; }
-  body { font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--ink); font-size: 10.5pt; line-height: 1.45; margin: 0; }
-  .ph { background: #fff3bf; padding: 0 3px; border-radius: 2px; }
-  .cover { height: 255mm; display: flex; flex-direction: column; justify-content: space-between; background: var(--navy); color: #fff; padding: 22mm 18mm; border-radius: 4mm; page-break-after: always; }
-  .cover .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 10pt; opacity: .8; }
-  .cover h1 { font-size: 34pt; line-height: 1.08; margin: 8mm 0 6mm; }
-  .cover h1 span { color: #F0B48E; font-style: italic; }
-  .cover p { font-size: 13pt; max-width: 140mm; opacity: .92; }
-  .cover .who { border-top: 1px solid rgba(255,255,255,.3); padding-top: 6mm; font-size: 10.5pt; }
-  .cover .who .ph { color: var(--ink); }
-  h1, h2, h3 { font-family: "Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,Georgia,serif; }
-  h2 { color: var(--navy); font-size: 16pt; margin: 0 0 3mm; }
-  .intro { background: var(--soft); border-left: 3pt solid var(--navy); padding: 4mm 5mm; margin-bottom: 6mm; }
-  .step { border: 1px solid var(--line); border-radius: 3mm; padding: 4mm 5mm 3mm; margin-bottom: 4mm; page-break-inside: avoid; }
-  .step h3 { margin: 0 0 2mm; font-size: 12pt; color: var(--navy); display: flex; gap: 3mm; align-items: baseline; }
-  .step h3 .n { flex: 0 0 auto; background: var(--navy); color: #fff; border-radius: 50%; width: 7mm; height: 7mm; display: inline-flex; align-items: center; justify-content: center; font-size: 10pt; }
-  .step .why { margin: 0 0 2mm; color: #4a5866; font-style: italic; }
+  body { font-family: "Work Sans","Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--black); font-size: 10.5pt; line-height: 1.5; margin: 0; }
+  .ph { background: #FEF9C3; padding: 0 3px; }
+  h1, h2, h3 { font-family: "Archivo Black","Arial Black",Impact,sans-serif; font-weight: 900; letter-spacing: -.02em; }
+  .cover { height: 255mm; display: flex; flex-direction: column; justify-content: space-between; background: var(--black); color: #FAFAFA; padding: 22mm 18mm; page-break-after: always; }
+  .cover .kicker { display: inline-block; text-transform: uppercase; letter-spacing: .12em; font-size: 9pt; font-weight: 700; border-bottom: 1.5pt solid #FAFAFA; padding-bottom: 1.5mm; }
+  .cover h1 { font-size: 34pt; line-height: 1.05; letter-spacing: -.03em; margin: 8mm 0 6mm; }
+  .cover h1 span { color: var(--red); }
+  .cover p { font-size: 13pt; max-width: 140mm; color: #D4D4D4; }
+  .cover .who { border-top: 1.5pt solid #FAFAFA; padding-top: 6mm; font-size: 10.5pt; }
+  .cover .who .ph { color: var(--black); }
+  h2 { font-size: 17pt; line-height: 1.1; margin: 0 0 3mm; }
+  .intro { background: var(--surface); border-left: 3pt solid var(--black); padding: 4mm 5mm; margin-bottom: 6mm; }
+  .step { border: 1.5pt solid var(--black); padding: 4mm 5mm 3mm; margin-bottom: 4mm; page-break-inside: avoid; }
+  .step h3 { margin: 0 0 2mm; font-size: 12.5pt; line-height: 1.2; display: flex; gap: 3mm; align-items: baseline; }
+  .step h3 .n { flex: 0 0 auto; font-size: 15pt; letter-spacing: -.02em; min-width: 9mm; }
+  .step .why { margin: 0 0 2mm; color: var(--text2); font-style: italic; }
   ul.check { list-style: none; padding: 0; margin: 0; }
   ul.check li { padding-left: 7mm; position: relative; margin-bottom: 1.4mm; }
-  ul.check li::before { content: ""; position: absolute; left: 0; top: 1mm; width: 3.6mm; height: 3.6mm; border: 1.2pt solid var(--navy); border-radius: .8mm; }
-  .warn { background: #fff4ec; border-left: 3pt solid var(--accent); padding: 2.5mm 4mm; margin-top: 2mm; font-size: 9.5pt; }
-  .tag { display: inline-block; font-size: 8pt; text-transform: uppercase; letter-spacing: .08em; background: #e7eef5; color: var(--navy); padding: .5mm 2mm; border-radius: 1mm; margin-left: 1mm; vertical-align: middle; }
-  .cta { background: var(--navy); color: #fff; border-radius: 3mm; padding: 6mm 7mm; margin-top: 6mm; page-break-inside: avoid; }
-  .cta h2 { color: #fff; }
-  .cta .ph { color: var(--ink); }
-  .legal { font-size: 8.5pt; color: #5b6875; margin-top: 5mm; }
+  ul.check li::before { content: ""; position: absolute; left: 0; top: 1mm; width: 3.6mm; height: 3.6mm; border: 1.3pt solid var(--black); }
+  .warn { background: var(--surface); border-left: 3pt solid var(--black); padding: 2.5mm 4mm; margin-top: 2mm; font-size: 9.5pt; }
+  .tag { display: inline-block; font-family: "Work Sans","Segoe UI",Arial,sans-serif; font-size: 7.5pt; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; border: 1.2pt solid var(--mid); color: var(--text2); padding: .4mm 2mm; margin-left: 1mm; vertical-align: middle; }
+  .cta { background: var(--black); color: #FAFAFA; padding: 6mm 7mm; margin-top: 6mm; page-break-inside: avoid; }
+  .cta h2 { color: #FAFAFA; }
+  .cta a { color: #FAFAFA; }
+  .cta .ph { color: var(--black); }
+  .legal { font-size: 8.5pt; color: var(--text2); margin-top: 5mm; }
 </style>
 </head>
 <body>
