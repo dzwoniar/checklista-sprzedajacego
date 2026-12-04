@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#12324a">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
+<script src="consent.js"></script>
 <style>
   .guarded [data-ok]{display:none}
   .guarded [data-guard]{display:block}
@@ -120,8 +121,11 @@
   window.dataLayer = window.dataLayer || [];
   // Zdarzenie Lead tylko raz na zapis (odświeżenie strony go nie powtarza)
   if (state === '1') {
-    window.dataLayer.push({ event: 'generate_lead', lead_type: 'checklista_sprzedajacego' });
-    if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_name: 'checklista_sprzedajacego' });
+    var eid = sessionStorage.getItem('lm_eid') || undefined;
+    var utm = {}; try { utm = JSON.parse(sessionStorage.getItem('lm_utm') || '{}'); } catch (e) {}
+    window.dataLayer.push({ event: 'generate_lead', lead_type: 'checklista_sprzedajacego', event_id: eid, utm_campaign: utm.utm_campaign, utm_content: utm.utm_content });
+    // fbq istnieje tylko po zgodzie na cookies (consent.js). eventID = deduplikacja z Conversions API.
+    if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_name: 'checklista_sprzedajacego' }, { eventID: eid });
     try { sessionStorage.setItem('lm_ok', 'tracked'); } catch (e) {}
   }
   document.getElementById('dl').addEventListener('click', function () {

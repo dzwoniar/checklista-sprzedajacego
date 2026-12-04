@@ -107,7 +107,11 @@ function initForm(form) {
       marketing_text: marketing && marketing.checked ? CONFIG.marketingText : '',
       source: form.dataset.source,
       page: location.href.split('?')[0],
-      utm: location.search,
+      utm: readJSON('lm_utm'),              // utm_source, utm_campaign, utm_content... z pierwszego wejścia
+      event_id: eventId(),                  // ten sam ID trafia do Pixela (deduplikacja z Conversions API)
+      fbp: cookie('_fbp'),                  // identyfikatory Meta do dopasowania w Conversions API
+      fbc: cookie('_fbc') || readRaw('lm_fbc'),
+      user_agent: navigator.userAgent,
       submitted_at: new Date().toISOString()
     };
 
@@ -129,6 +133,15 @@ function initForm(form) {
       errBox.style.display = 'block';
     });
   });
+}
+
+function readRaw(k) { try { return sessionStorage.getItem(k) || ''; } catch (e) { return ''; } }
+function readJSON(k) { try { return JSON.parse(sessionStorage.getItem(k) || '{}'); } catch (e) { return {}; } }
+function cookie(name) { var m = document.cookie.match('(?:^|; )' + name + '=([^;]*)'); return m ? decodeURIComponent(m[1]) : ''; }
+function eventId() {
+  var id = readRaw('lm_eid');
+  if (!id) { id = 'lead_' + Date.now() + '_' + Math.random().toString(36).slice(2, 10); try { sessionStorage.setItem('lm_eid', id); } catch (e) {} }
+  return id;
 }
 
 function send(payload) {

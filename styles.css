@@ -261,3 +261,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s3);justify-content
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .js [data-reveal]{opacity:1;transform:none}
 }
+
+/* ====== Baner cookies (pojawia się tylko, gdy ustawiony jest Pixel) ====== */
+#cookie-bar{position:fixed;left:var(--s2);right:var(--s2);bottom:var(--s2);z-index:900;max-width:720px;margin:0 auto;background:var(--harbor-deep);color:#E6EDF2;border-radius:var(--radius-lg);padding:var(--s2) var(--s3);display:flex;gap:var(--s2) var(--s3);align-items:center;flex-wrap:wrap;box-shadow:0 20px 50px rgba(0,0,0,.3);font-size:14px;line-height:1.5}
+#cookie-bar p{margin:0;flex:1 1 300px}
+#cookie-bar a{color:var(--peach)}
+.cookie-actions{display:flex;gap:var(--s1);flex:0 0 auto}
+.cookie-actions button{font:inherit;font-weight:600;font-size:14px;min-height:44px;padding:10px 18px;border-radius:var(--radius);cursor:pointer;border:1.5px solid #E6EDF2;background:transparent;color:#fff;transition:background .25s var(--ease),color .25s var(--ease)}
+@media (hover:hover){.cookie-actions button:hover{background:#fff;color:var(--harbor-deep)}}
+@media (max-width:600px){#cookie-bar{left:var(--s1);right:var(--s1);bottom:var(--s1);padding:var(--s2)}.cookie-actions{width:100%}.cookie-actions button{flex:1}}
