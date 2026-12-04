@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 470" role="img" aria-labelledby="t">
+  <title id="t">Okładka checklisty: 12 kroków przed wystawieniem mieszkania</title>
+  <defs>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0b2233" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <!-- tylna kartka -->
+  <g transform="rotate(6 250 240)" filter="url(#sh)">
+    <rect x="120" y="40" width="270" height="380" rx="10" fill="#ffffff"/>
+    <g fill="none" stroke="#12324a" stroke-width="2">
+      <rect x="145" y="120" width="14" height="14" rx="3"/><rect x="145" y="160" width="14" height="14" rx="3"/>
+      <rect x="145" y="200" width="14" height="14" rx="3"/><rect x="145" y="240" width="14" height="14" rx="3"/>
+      <rect x="145" y="280" width="14" height="14" rx="3"/><rect x="145" y="320" width="14" height="14" rx="3"/>
+    </g>
+    <g fill="#d5dde5">
+      <rect x="172" y="122" width="180" height="9" rx="4"/><rect x="172" y="162" width="150" height="9" rx="4"/>
+      <rect x="172" y="202" width="170" height="9" rx="4"/><rect x="172" y="242" width="130" height="9" rx="4"/>
+      <rect x="172" y="282" width="175" height="9" rx="4"/><rect x="172" y="322" width="140" height="9" rx="4"/>
+    </g>
+    <path d="M147 165 l4 5 l8 -10" stroke="#c2410c" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M147 125 l4 5 l8 -10" stroke="#c2410c" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- okładka -->
+  <g transform="rotate(-4 180 240)" filter="url(#sh)">
+    <rect x="40" y="40" width="280" height="390" rx="10" fill="#12324a"/>
+    <text x="66" y="92" fill="#ffffff" fill-opacity=".75" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12" letter-spacing="2">BEZPŁATNA CHECKLISTA</text>
+    <text font-family="Segoe UI, Roboto, Arial, sans-serif" font-weight="700" fill="#ffffff">
+      <tspan x="64" y="170" font-size="84" fill="#ffb38a">12</tspan>
+      <tspan x="64" y="212" font-size="27">kroków przed</tspan>
+      <tspan x="64" y="245" font-size="27">wystawieniem</tspan>
+      <tspan x="64" y="278" font-size="27">mieszkania</tspan>
+    </text>
+    <text x="66" y="318" fill="#ffffff" fill-opacity=".85" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13">Dokumenty · cena · biuro · zadatek</text>
+    <text x="66" y="338" fill="#ffffff" fill-opacity=".85" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13">+ zamiana i sprzedaż po spadku</text>
+    <line x1="66" y1="372" x2="294" y2="372" stroke="#ffffff" stroke-opacity=".3"/>
+    <text x="66" y="398" fill="#ffffff" fill-opacity=".75" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="12">PDF · 12 kroków do odhaczenia</text>
+  </g>
+</svg>

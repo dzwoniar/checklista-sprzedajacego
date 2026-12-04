@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dziękujemy! Checklista jest w drodze | [NAZWA BIURA]</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#12324a">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .guarded [data-ok]{display:none}
+  .guarded [data-guard]{display:block}
+  [data-guard]{display:none}
+  .next-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:20px}
+  @media (max-width:900px){.next-grid{grid-template-columns:1fr}}
+</style>
+<!-- ANALITYKA: GA4 / GTM / Meta Pixel (po banerze zgód). Zdarzenie Lead wysyła skrypt na dole. -->
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="logo"><img src="assets/favicon.svg" alt="" width="32" height="32"><span class="ph">[NAZWA BIURA]</span></div>
+  </div>
+</header>
+
+<main>
+  <!-- Widok po poprawnym zapisie -->
+  <div data-ok>
+    <section class="ty-hero">
+      <div class="wrap">
+        <div class="progress" aria-label="Postęp: krok 1 z 2">
+          <div class="bar"><span></span></div>
+          <div class="labels"><b>✓ Krok 1: checklista</b><span>Krok 2: diagnoza Twojego mieszkania</span></div>
+        </div>
+        <div class="ty-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="40" height="40"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h1>Gotowe! Checklista jest już w drodze</h1>
+        <p class="sub" style="margin:0 auto 20px">Wysłaliśmy ją na Twój e-mail. Zwykle dociera w ciągu 2 minut. Nie chcesz czekać? Pobierz ją od razu.</p>
+        <a class="btn btn-inline" href="checklista.pdf" download="Checklista-sprzedajacego-12-krokow.pdf" id="dl">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Pobierz PDF teraz
+        </a>
+        <div class="bonus">
+          <p><strong>Niespodzianka:</strong> „6 pytań do biura” na jednej kartce do wydruku. Wpisz odpowiedzi trzech biur obok siebie i porównaj je w minutę.</p>
+          <a class="btn btn-inline btn-secondary" href="bonus-pytania-do-biura.pdf" download="6-pytan-do-biura.pdf" id="bonus">Pobierz bonus</a>
+        </div>
+        <div class="spam-tip">
+          <strong>Nie widzisz maila?</strong>
+          <ol>
+            <li>Zajrzyj do folderu <strong>Spam</strong> lub zakładki <strong>Oferty</strong> (Gmail).</li>
+            <li>Dodaj <span class="ph">[nadawca@twojadomena.pl]</span> do kontaktów, żeby kolejne wiadomości trafiały do skrzynki głównej.</li>
+            <li>Nadal nic po 10 minutach? Pobierz PDF przyciskiem powyżej albo napisz: <span class="ph">[kontakt@twojadomena.pl]</span>.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="wrap">
+        <h2>Co teraz?</h2>
+        <p class="lead">Trzy rzeczy, które możesz zrobić jeszcze dziś.</p>
+        <div class="next-grid">
+          <div class="card featured">
+            <span class="badge">Bezpłatnie</span>
+            <h3>Krok 2: diagnoza sprzedaży Twojego mieszkania w 24 h</h3>
+            <p>Checklista mówi, co sprawdzić. Diagnoza mówi, jak to wygląda u Ciebie: widełki ceny na podstawie transakcji z okolicy, lista brakujących dokumentów i plan sprzedaży dopasowany do sytuacji (zamiana, spadek, przeprowadzka). Odpowiedź e-mailem, bez zobowiązań. To nie jest operat szacunkowy.</p>
+            <a class="btn" href="[LINK-DO-STRONY-DIAGNOZY]" id="diag">Chcę diagnozę mojego mieszkania</a>
+          </div>
+          <div class="card">
+            <h3>Zacznij od kroków 3 i 5</h3>
+            <p>Najwięcej pieniędzy i nerwów oszczędzają: <strong>cena z transakcji</strong> (krok 3) i <strong>6 pytań do biura</strong> (krok 5). Zrobisz je w 20 minut.</p>
+          </div>
+          <div class="card">
+            <h3>Zobacz, jak pracujemy</h3>
+            <p>Przeczytaj opinie sprzedających na naszym profilu Google albo zajrzyj na nasz profil, gdzie pokazujemy prawdziwe sprzedaże.</p>
+            <p><a href="[LINK-DO-PROFILU-GOOGLE]" rel="noopener" target="_blank">Opinie w Google</a> · <a href="[LINK-FACEBOOK]" rel="noopener" target="_blank">Facebook</a> · <a href="[LINK-INSTAGRAM]" rel="noopener" target="_blank">Instagram</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block alt">
+      <div class="wrap final-grid" style="grid-template-columns:1fr 1fr">
+        <div class="video-ph"><span class="ph">[Opcjonalnie: 60-sekundowe wideo powitalne agenta, np. „Jak korzystać z checklisty”. Osadź z YouTube w trybie youtube-nocookie.com]</span></div>
+        <div>
+          <h2>Kto Ci odpowie, jeśli masz pytanie</h2>
+          <p><strong class="ph">[Imię i nazwisko]</strong>, <span class="ph">[NAZWA BIURA]</span>. Odpisz na maila z checklistą, a odpowiem osobiście. Nie przekazujemy Twojego adresu nikomu.</p>
+          <div class="proof-bar">
+            <span><span class="stars" aria-hidden="true">★★★★★</span> <span class="ph">[4,9]</span>/5 z <span class="ph">[N]</span> opinii w Google</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Widok przy wejściu bez zapisu (bezpośredni link) -->
+  <section class="ty-hero" data-guard>
+    <div class="wrap">
+      <h1>Ta strona pojawia się po zapisie</h1>
+      <p class="sub" style="margin:0 auto 20px">Checklistę „12 kroków do sprzedaży mieszkania” wysyłamy na e-mail. Zostaw adres, a dostaniesz ją od razu.</p>
+      <a class="btn btn-inline" href="index.html#pobierz">Odbieram checklistę</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 <span class="ph">[NAZWA BIURA, adres, NIP]</span></span>
+    <span><a href="polityka-prywatnosci.html">Polityka prywatności</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var state = null;
+  try { state = sessionStorage.getItem('lm_ok'); } catch (e) {}
+  if (!state) { document.body.classList.add('guarded'); return; }
+
+  window.dataLayer = window.dataLayer || [];
+  // Zdarzenie Lead tylko raz na zapis (odświeżenie strony go nie powtarza)
+  if (state === '1') {
+    window.dataLayer.push({ event: 'generate_lead', lead_type: 'checklista_sprzedajacego' });
+    if (typeof window.fbq === 'function') window.fbq('track', 'Lead', { content_name: 'checklista_sprzedajacego' });
+    try { sessionStorage.setItem('lm_ok', 'tracked'); } catch (e) {}
+  }
+  document.getElementById('dl').addEventListener('click', function () {
+    window.dataLayer.push({ event: 'file_download', file_name: 'checklista.pdf' });
+  });
+  document.getElementById('bonus').addEventListener('click', function () {
+    window.dataLayer.push({ event: 'file_download', file_name: 'bonus-pytania-do-biura.pdf' });
+  });
+  document.getElementById('diag').addEventListener('click', function () {
+    window.dataLayer.push({ event: 'diagnoza_click', placement: 'thank_you' });
+  });
+})();
+</script>
+</body>
+</html>
